@@ -1,3 +1,3 @@
 # Commands
 
-- [auto-delete commands](auto-delete)
+- [auto-delete commands](Auto-Delete-Commands)
