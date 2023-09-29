@@ -1,0 +1,18 @@
+## /auto-delete config
+
+> Note: rerunning this in the same channel will overwrite the channel's configuration. You don't need to run `/auto-delete stop` before running this to reconfigure a channel.
+
+<img width="357" alt="image" src="https://github.com/calebdinsmore/october-bumpers-bot/assets/8718319/3ebfc451-5126-40be-8840-e01c295ea9ef">
+
+**Arguments**:
+- `delete` (One of: "all", "photo", "text")
+  - Determines what messages to automatically delete. Selecting "photo" will only delete messages with photo attachments or embeds, "text" only messages containing just text, and "all" is self-explanatory.
+- `delete_after`
+  - Amount of time in **minutes** to allow a message to remain before deleting.
+
+## /auto-delete stop
+
+Stops auto-deletions in the current channel.
+
+
+
