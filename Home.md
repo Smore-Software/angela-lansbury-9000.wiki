@@ -1,3 +1,3 @@
 # Commands
 
-- [auto-delete commands](Auto-Delete-Commands)
+- [Channel auto-delete commands](Channel-Auto-Delete-Commands)
