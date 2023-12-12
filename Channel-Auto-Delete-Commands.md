@@ -1,4 +1,4 @@
-## /auto-delete config
+## /channel-auto-delete config
 
 > Note: rerunning this in the same channel will overwrite the channel's configuration. You don't need to run `/auto-delete stop` before running this to reconfigure a channel.
 
@@ -10,7 +10,7 @@
 - `delete_after`
   - Amount of time in **minutes** to allow a message to remain before deleting.
 
-## /auto-delete stop
+## /channel-auto-delete stop
 
 Stops auto-deletions in the current channel.
 
