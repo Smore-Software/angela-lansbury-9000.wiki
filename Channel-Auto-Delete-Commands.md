@@ -1,8 +1,9 @@
+<img width="474" alt="image" src="https://github.com/calebdinsmore/angela-lansbury-9000/assets/8718319/47b31a35-d4a3-40be-9689-ed51f5ce0aa1">
+
+
 ## /channel-auto-delete config
 
 > Note: rerunning this in the same channel will overwrite the channel's configuration. You don't need to run `/auto-delete stop` before running this to reconfigure a channel.
-
-<img width="357" alt="image" src="https://github.com/calebdinsmore/october-bumpers-bot/assets/8718319/3ebfc451-5126-40be-8840-e01c295ea9ef">
 
 **Arguments**:
 - `delete` (One of: "all", "photo", "text")
