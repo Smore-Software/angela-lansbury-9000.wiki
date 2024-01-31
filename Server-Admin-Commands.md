@@ -11,3 +11,7 @@ Disable Angela's image prompts server-wide.
 **Arguments:**
 * `enabled`
   * Options: ✅, ❌
+
+### A note on future work
+
+I intend to build a much better interface for tweaking these kinds of settings, since modifying values like this via Discord commands is clunky and not very discoverable. This is a sizable undertaking, however, and for now this works.
