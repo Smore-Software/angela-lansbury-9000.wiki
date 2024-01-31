@@ -3,7 +3,7 @@
 These commands enable users to easily view and search **active** threads in the server. Inactive and closed threads are not indexed in these commands at this time.
 
 > ⚠️ Known issues:
-> - There appears to be a bug impacting mobile users (potentially only iOS users) where certain thread names might break `/threads all`. I haven't narrowed down the exact cause yet, but this is something to keep in mind. If you invoke `/threads all` on a mobile device and get an eternal `Angela Lansbury 9000 is thinking` message, your server is likely impacted.
+> - There appears to be a Discord bug impacting mobile users (potentially only iOS users) where certain thread names might break `/threads all`. I haven't narrowed down the exact cause yet, but this is something to keep in mind. If you invoke `/threads all` on a mobile device and get an eternal `Angela Lansbury 9000 is thinking` message, your server is likely impacted.
 
 ## /threads all
 
