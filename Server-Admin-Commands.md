@@ -4,8 +4,6 @@ These commands enable server moderators (specifically any user with the `Manage 
 
 ## /server-admin toggle-image-prompts
 
-**Arguments:**
-
 Disable Angela's image prompts server-wide.
 
 **Arguments:**
